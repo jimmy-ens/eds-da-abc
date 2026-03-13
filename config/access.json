@@ -1,0 +1,7 @@
+{
+  "admin": {
+    "require": {
+      "email": ["jimmyh@ensemble.com"]
+    }
+  }
+}
